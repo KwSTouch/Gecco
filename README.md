@@ -55,8 +55,8 @@ Gecco is released under the MIT license. See LICENSE for details.
 
 ## Dependency security
 
-Level: **full**: Dependabot alerts and security updates. Critical and high alerts get a Fix ticket as the team's dependency security agreements describe: right away for a direct alert, otherwise in the two-weekly round.
+Level: **full**: Dependabot alerts, no automatic security pull requests. Critical and high alerts are followed up as the team's dependency security agreements describe: a Fix ticket right away for a direct alert, otherwise in the two-weekly round.
 
 Exposure: medium. Impact: medium. The library runs inside the Wait iOS app on users' devices and follows the level of the Wait repository. It has no dependencies of its own.
 
-Decided on 2026-12-30, following SOFT-1301.
+Decided on 2026-12-30, following SOFT-1301; security pull requests turned off on 2026-12-31 in SOFT-1623.
